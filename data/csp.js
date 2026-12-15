@@ -123,6 +123,8 @@ window.CSP = {
     { name: 'Hello 算法', url: 'https://github.com/krahets/hello-algo', desc: '动画图解数据结构和算法（★133k），入门友好', tag: '开源' },
     { name: '代码随想录', url: 'https://programmercarl.com/', desc: '按题型分类的刷题路线与题解（中文，免费）', tag: '刷题路线' },
     { name: 'OI-Wiki', url: 'https://oi-wiki.org/', desc: '算法竞赛知识百科：数据结构、图论、DP 模板', tag: '知识库' },
+    { name: 'algorithm-visualizer', url: 'https://github.com/algorithm-visualizer/algorithm-visualizer', desc: '算法可视化平台（★49.7k）：看 BFS/DP/排序怎么一步步跑（要挂代理）', tag: '开源' },
+    { name: '代码随想录（GitHub）', url: 'https://github.com/youngyangyang04/leetcode-master', desc: '《代码随想录》LeetCode 刷题攻略（★62.9k）：200 道经典题目顺序 + 60 万字详解', tag: '刷题路线' },
     { name: '洛谷', url: 'https://www.luogu.com.cn/', desc: '国内题号最全的 OJ；可找 CSP 真题与题单', tag: '刷题' },
     { name: 'mingyush/csp', url: 'https://github.com/mingyush/csp', desc: '⚠️ 这是 CSP-J/S（青少年信息学奥赛）资料库，不是 CCF CSP 认证；入门算法可参考，别混淆赛制', tag: '注意区分' },
   ],
