@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模考计时 · CSP 备考</title>
+<meta name="theme-color" content="#3f7d5a">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="index.html"><span class="mark">C</span><span>CSP 备考</span></a>
+    <nav>
+      <a href="index.html#exam">赛制</a>
+      <a href="index.html#strategy">题型策略</a>
+      <a href="index.html#map">知识地图</a>
+      <a href="index.html#plan">刷题计划</a>
+      <a href="index.html#res">资料</a>
+      <a href="timer.html" class="on">模考计时</a>
+    </nav>
+  </div>
+</header>
+
+<main class="timer-wrap">
+  <h1 style="font-size:26px;text-align:center;margin-bottom:4px">CSP 模考计时器</h1>
+  <p class="sub" style="text-align:center;margin:0 auto 18px">4 小时 · 5 题 · 500 分。点「开始」后按真实考场节奏停表；时间到会自动提示。</p>
+  <div class="timer-big" id="big">04:00:00</div>
+  <div class="timer-status" id="status">准备开始 · 总时长 240 分钟</div>
+  <div class="timer-bar"><i id="bar" style="width:100%"></i></div>
+  <div class="blocks" id="blocks"></div>
+  <div class="btn-row">
+    <button class="btn" id="btnStart">开始</button>
+    <button class="btn ghost" id="btnPause" disabled>暂停</button>
+    <button class="btn ghost" id="btnReset">重置</button>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:13px;margin-top:22px">
+    时间分配建议来自 CCF 官方经验访谈：Q1/Q2 ≤ 1 小时，Q3 约 45 分钟，Q4/Q5 剩余时间拿部分分。
+  </p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><a href="index.html">← 返回 CSP 备考</a></span>
+    <span>参考：<a href="https://cspro.org" target="_blank" rel="noopener">CCF CSP 官网</a></span>
+  </div>
+</footer>
+
+<script src="data/csp.js"></script>
+<script src="assets/timer.js"></script>
+</body>
+</html>

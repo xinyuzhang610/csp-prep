@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSP 认证备考 · 知识地图 + 刷题计划</title>
+<meta name="description" content="CCF CSP 认证备考：官方赛制、五题策略、知识地图（基础→数据结构→算法→大模拟→应试）、刷题计划、资料与模考计时。">
+<meta name="theme-color" content="#3f7d5a">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="index.html"><span class="mark">C</span><span>CSP 备考</span></a>
+    <nav>
+      <a href="#exam">赛制</a>
+      <a href="#strategy">题型策略</a>
+      <a href="#map">知识地图</a>
+      <a href="#plan">刷题计划</a>
+      <a href="#res">资料</a>
+      <a href="timer.html">模考计时</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>CCF CSP 认证 · 备考工作台</h1>
+    <p class="sub">依据 CCF 官方简介与官方经验分享整理：<b>4 小时 · 5 题 · 每题 100 分</b>。先把基础写熟，再以题带点刷真题，按题号梯度分配时间。</p>
+    <span class="countdown" id="countdown"></span>
+    <div class="metrics" id="metrics"></div>
+  </div>
+
+  <section id="exam">
+    <div class="wrap">
+      <h2>赛制速查</h2>
+      <p class="sec-sub" id="examSub"></p>
+      <div class="grid g2" id="facts"></div>
+    </div>
+  </section>
+
+  <section id="strategy">
+    <div class="wrap">
+      <h2>五题策略（官方经验：Q1/Q2 基本盘 → Q3 分水岭 → Q4/Q5 深水区）</h2>
+      <p class="sec-sub">时间预算：前两题 ≤ 1 小时；Q3 约 45 分钟；Q4/Q5 用剩余时间拿部分分。参考自 CCF《CSP 题型分析与考场应对策略》</p>
+      <div class="grid g5" id="strategyGrid"></div>
+    </div>
+  </section>
+
+  <section id="map">
+    <div class="wrap">
+      <h2>知识地图 <span class="sec-sub" style="display:inline"> · 点标题展开，勾选存本机浏览器</span></h2>
+      <p class="sec-sub">按「基础 → 数据结构 → 算法 → 大模拟 → 应试」五块过一遍；每块下面的条目能自己写出来、讲清楚，才算过。</p>
+      <div class="progress-line"><span id="mapDone">0 / 0</span><span class="bar"><i id="mapBar" style="width:0%"></i></span><span id="mapPct">0%</span></div>
+      <div id="modules"></div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="wrap">
+      <h2>刷题计划</h2>
+      <p class="sec-sub" id="planSub"></p>
+      <div class="progress-line"><span id="planDone">0 / 0</span><span class="bar"><i id="planBar" style="width:0%"></i></span><span id="planPct">0%</span></div>
+      <div id="planBox"></div>
+    </div>
+  </section>
+
+  <section id="res">
+    <div class="wrap">
+      <h2>资料与来源</h2>
+      <p class="sec-sub">全部带来源链接；「官方」为 CCF 官网，「开源」为 GitHub/公开站点。注意区分 CCF CSP 认证与青少年 CSP-J/S。</p>
+      <div class="grid" id="resGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>CSP 备考 · 数据更新于 <span id="updated"></span> · 依据 CCF CSP 官网（2026-08-03 简介、2026-03-12 经验分享）</span>
+    <span>相关项目：<a href="https://xinyuzhang610.github.io/baoyan-workbench/" target="_blank" rel="noopener">保研工作台</a> · <a href="https://xinyuzhang610.github.io/learning-notes/" target="_blank" rel="noopener">学习笔记</a></span>
+  </div>
+</footer>
+
+<script src="data/csp.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
